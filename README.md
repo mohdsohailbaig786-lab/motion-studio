@@ -10,8 +10,8 @@ Canvas 2D par local-first motion graphics scene maker.
 3. Preset gallery se 12 ready scenes ek tap mein add karein. Duplicate, arrows aur delete se sequence banayein.
 4. 16:9 YouTube, 9:16 Shorts ya 1:1 square chunein. Redmi 8 ke liye default 360p, 35 stars behtar hain.
 5. Project automatic localStorage mein save hota hai. JSON nikalein se backup; JSON kholein se import. Browser data clear karne se local projects mit sakte hain.
-6. Video render: Auto mein local Mediabunny + WebCodecs AVC MP4 (AAC voiceover ke saath) pehle try hota hai. Unsupported browser par real-time MediaRecorder WebM fallback. WebM option se seedha WebM record karein. Render ke baad download link dabayein. PNG current frame alag export hota hai.
-7. Voiceover file attach karein to preview mein audio aur MP4 (AAC available ho) aur WebM export mein audio track record hota hai jab browser ijazat de. Audio failure par video-only saaf bataya jata hai. Audio files JSON/localStorage mein shamil nahin; reload ke baad dobara attach karein.
+6. Video render: Auto mein local Mediabunny + WebCodecs AVC MP4 (AAC/Opus voiceover ke saath) pehle try hota hai. Unsupported browser par real-time MediaRecorder WebM fallback. WebM option se seedha WebM record karein. Render ke baad download link dabayein. PNG current frame alag export hota hai.
+7. Voiceover file attach karein to preview mein audio aur MP4 (AAC ya Opus available ho) aur WebM export mein audio track record hota hai jab browser ijazat de. Audio failure par video-only saaf bataya jata hai. Audio files JSON/localStorage mein shamil nahin; reload ke baad dobara attach karein.
 8. Export mein screen ko saamne rakhein. Wake Lock best-effort hai; unsupported browser ya battery restrictions mein screen khud band ho sakti hai. Lambi/high-res projects RAM use karte hain.
 9. Install karein button ya browser menu se PWA install karein. Pehli online load aur cache complete hone ke baad offline chalti hai.
 
@@ -39,7 +39,7 @@ Vanilla index.html, style.css, app.js; no runtime CDN. Versioned service-worker 
 
 ## Motion Studio v2
 - Har scene ka Cut / Crossfade / Slide / Zoom / Wipe agley scene ki boundary par lagta hai. Transition us scene ke aakhri hisse mein hota hai; total duration nahin barhta.
-- Voiceover attach karne par Auto export AVC video + AAC audio MP4 banata hai. AAC/WebCodecs unavailable hon to WebM fallback. Audio timeline par zero se shuru, chhoti audio ke baad silence aur lambi audio timeline ke end par trim hoti hai. MP4 decode ke liye audio RAM mein khulti hai: Redmi par chhoti audio rakhein.
+- Voiceover attach karne par Auto export AVC video + AAC audio MP4 (AAC na ho to Opus-in-MP4) banata hai. AAC unavailable ho to Opus-in-MP4 try hota hai; dono audio codecs ya AVC unavailable hon to WebM fallback. Opus-in-MP4 purane phone/video editors mein supported nahin ho sakta. Audio timeline par zero se shuru, chhoti audio ke baad silence aur lambi audio timeline ke end par trim hoti hai. MP4 decode ke liye audio RAM mein khulti hai: Redmi par chhoti audio rakhein.
 - Tools > Script se scenes: Roman Urdu script paste karein, 3–18 max alfaaz chunein; sentence/newline aur word limits se kinetic scenes timeline mein add hote hain (100 scenes limit).
 - Har scene mein PNG/JPEG/WebP background import, dim aur blur. 1280px tak JPEG resize, project JSON mein image shamil. LocalStorage bhar sakti hai: JSON backup karein. Video backgrounds jaan-boojh kar supported nahin, low-end phone ki reliability ke liye.
 - Brand kit mein channel, tagline, 3 colors aur Roman font save karein. Naye scenes colors/font lete hain; naye intro/lower channel text bhi lete hain. Apply se existing intro/lower thirds update hote hain. Urdu Nastaliq auto rehta hai.
